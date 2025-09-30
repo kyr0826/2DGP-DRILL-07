@@ -40,8 +40,17 @@ class Zombie:
         self.image.clip_draw(self.frame * frame_width,0, frame_width, frame_height,
                              self.x, self.y, frame_width// 2, frame_height// 2)
 
+class BigBall:
+    pass
+
+class SmallBall:
+    pass
 
 def spawn_balls():
+    global world
+
+    balls = [BigBall() if random.randint(0,100) % 2 == 0 else SmallBall() for _ in range(20)]
+    world += balls
     pass
 
 
