@@ -49,8 +49,8 @@ class BigBall:
 
     def update(self):
         self.y -= self.speed
-        if self.y < 50 :
-            self.y = 50
+        if self.y < 60 :
+            self.y = 60
 
     def draw(self):
         self.image.draw(self.x, self.y)
