@@ -45,9 +45,10 @@ class BigBall:
         self.x = random.randint(20, 780)
         self.y = 599
         self.image = load_image('ball41x41.png')
+        self.speed = random.randint(5, 15)
 
     def update(self):
-        self.y -= 5
+        self.y -= self.speed
         if self.y < 50 :
             self.y = 50
 
@@ -59,9 +60,10 @@ class SmallBall:
         self.x = random.randint(10, 790)
         self.y = 599
         self.image = load_image('ball21x21.png')
+        self.speed = random.randint(5, 15)
 
     def update(self):
-        self.y -= 5
+        self.y -= self.speed
         if self.y < 50:
             self.y = 50
 
