@@ -75,6 +75,7 @@ def spawn_balls():
     world += [BigBall() if random.randint(0,100) % 2 == 0 else SmallBall() for _ in range(20)]
 
 
+
 def reset_world():
     global running, world
 
