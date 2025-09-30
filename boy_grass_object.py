@@ -72,10 +72,7 @@ class SmallBall:
 
 def spawn_balls():
     global world
-
-    balls = [BigBall() if random.randint(0,100) % 2 == 0 else SmallBall() for _ in range(20)]
-    world += balls
-    pass
+    world += [BigBall() if random.randint(0,100) % 2 == 0 else SmallBall() for _ in range(20)]
 
 
 def reset_world():
