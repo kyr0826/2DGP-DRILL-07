@@ -41,10 +41,32 @@ class Zombie:
                              self.x, self.y, frame_width// 2, frame_height// 2)
 
 class BigBall:
-    pass
+    def __init__(self):
+        self.x = random.randint(20, 780)
+        self.y = 599
+        self.image = load_image('ball41x41.png')
+
+    def update(self):
+        self.y -= 5
+        if self.y < 50 :
+            self.y = 50
+
+    def draw(self):
+        self.image.draw(self.x, self.y)
 
 class SmallBall:
-    pass
+    def __init__(self):
+        self.x = random.randint(10, 790)
+        self.y = 599
+        self.image = load_image('ball21x21.png')
+
+    def update(self):
+        self.y -= 5
+        if self.y < 50:
+            self.y = 50
+
+    def draw(self):
+        self.image.draw(self.x, self.y)
 
 def spawn_balls():
     global world
